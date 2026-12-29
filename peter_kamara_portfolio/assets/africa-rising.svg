@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs><linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffcf69"/><stop offset="1" stop-color="#b64b27"/></linearGradient></defs>
+<rect width="900" height="620" fill="#19110f"/><circle cx="655" cy="260" r="230" fill="url(#sun)"/>
+<path d="M0 455c130-80 235-70 360-25 145 52 240 25 540-70v260H0z" fill="#291512"/>
+<path d="M515 480c-20-85 10-160 65-210l-10-60 40-55 50 10 35 55-15 50c40 35 70 90 65 210z" fill="#130f0e"/>
+<path d="M610 220c-30-30-22-83 18-105 45-25 96 4 96 53 0 38-26 67-62 70z" fill="#17100e"/>
+<text x="60" y="120" fill="#f7c46a" font-family="Arial" font-size="18" letter-spacing="8">A NEW STORY</text><text x="55" y="235" fill="#fff3dd" font-family="Georgia,serif" font-size="86" font-weight="bold">AFRICA</text><text x="55" y="330" fill="#fff3dd" font-family="Georgia,serif" font-size="86" font-weight="bold">RISING</text>
+<text x="65" y="385" fill="#f6c77c" font-family="Arial" font-size="19" letter-spacing="3">VISION • CULTURE • POSSIBILITY</text>
+<text x="60" y="565" fill="#c18a5a" font-family="Arial" font-size="13" letter-spacing="4">CAMPAIGN ART DIRECTION / CONCEPT 06</text></svg>

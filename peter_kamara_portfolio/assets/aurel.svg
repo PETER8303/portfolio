@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<defs><linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8d8c7"/><stop offset="1" stop-color="#8f6f5d"/></linearGradient><linearGradient id="bottle" x2="1"><stop stop-color="#080909"/><stop offset=".5" stop-color="#39352f"/><stop offset="1" stop-color="#080909"/></linearGradient></defs>
+<rect width="900" height="620" fill="url(#bg)"/><ellipse cx="470" cy="520" rx="250" ry="36" fill="#2b211b" opacity=".23"/>
+<rect x="368" y="155" width="205" height="335" rx="28" fill="url(#bottle)"/><rect x="430" y="100" width="82" height="70" rx="8" fill="#171615"/><rect x="422" y="82" width="98" height="24" rx="4" fill="#bca276"/>
+<rect x="390" y="260" width="160" height="145" fill="#171615" stroke="#b99b6a" stroke-width="1"/>
+<text x="470" y="320" fill="#d7bd8d" font-family="Georgia,serif" font-size="42" letter-spacing="5" text-anchor="middle">AUREL</text><text x="470" y="350" fill="#d6c7aa" font-family="Arial" font-size="11" letter-spacing="3" text-anchor="middle">BOTANICAL SKINCARE</text><text x="470" y="380" fill="#b6a48a" font-family="Arial" font-size="10" letter-spacing="2" text-anchor="middle">RESTORE / NO. 01</text>
+<text x="65" y="565" fill="#4b3d31" font-family="Arial" font-size="13" letter-spacing="4">PACKAGING DESIGN / CONCEPT 04</text></svg>

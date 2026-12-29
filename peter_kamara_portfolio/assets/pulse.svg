@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620">
+<rect width="900" height="620" fill="#090b12"/><circle cx="720" cy="80" r="230" fill="#6339b9" opacity=".17"/>
+<rect x="275" y="35" width="350" height="550" rx="42" fill="#161925" stroke="#77708f" stroke-width="4"/><rect x="293" y="62" width="314" height="510" rx="28" fill="#0c101b"/>
+<text x="325" y="125" fill="#fff" font-family="Arial" font-size="28" font-weight="bold">PULSE</text><text x="325" y="170" fill="#8e91a6" font-family="Arial" font-size="14">Good evening</text><text x="325" y="225" fill="#fff" font-family="Arial" font-size="32" font-weight="bold">KSh 82,450</text><text x="325" y="250" fill="#a5a6b8" font-family="Arial" font-size="12">TOTAL BALANCE</text>
+<rect x="320" y="285" width="260" height="145" rx="14" fill="#171d2c"/><path d="M335 390l45-35 40 12 38-70 42 26 42-60 35 10" fill="none" stroke="#a77aff" stroke-width="5"/><path d="M335 390l45-35 40 12 38-70 42 26 42-60 35 10v65H335z" fill="#7a4fd4" opacity=".15"/>
+<text x="325" y="465" fill="#fff" font-family="Arial" font-size="15">Recent activity</text><rect x="325" y="485" width="245" height="1" fill="#303447"/><text x="325" y="515" fill="#b6b9c8" font-family="Arial" font-size="12">Transfer received</text><text x="325" y="545" fill="#a77aff" font-family="Arial" font-size="13">+ KSh 12,000</text>
+<text x="65" y="565" fill="#a7a0bd" font-family="Arial" font-size="13" letter-spacing="4">DIGITAL PRODUCT / CONCEPT 05</text></svg>
